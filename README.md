@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-First CRM - Frontend
+
+A modern AI-powered Healthcare Professional (HCP) Customer Relationship Management (CRM) frontend built using Next.js.
+
+## Features
+
+- Log HCP interactions using a structured form
+- AI-powered conversational interface
+- Responsive UI with Tailwind CSS
+- Redux Toolkit for state management
+- Integration with FastAPI backend
+- Real-time communication with LangGraph AI Agent
+- Loading states and user-friendly notifications
+
+---
+
+## Tech Stack
+
+- Next.js (App Router)
+- React
+- TypeScript
+- Tailwind CSS
+- Redux Toolkit
+- Axios
+
+---
+
+## Project Structure
+
+```
+src/
+│
+├── app/
+├── components/
+├── services/
+├── store/
+├── types/
+└── styles/
+```
+
+---
 
 ## Getting Started
 
-First, run the development server:
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The application will run at:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## Backend Requirement
 
-To learn more about Next.js, take a look at the following resources:
+The frontend expects the FastAPI backend to be running at:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+http://127.0.0.1:8000
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## Main Features
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- HCP Interaction Form
+- AI CRM Assistant
+- Save Interaction
+- Chat-based Interaction
+- Responsive Layout
+- API Integration
+- Loading Indicators
+- Toast Notifications
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## AI Workflow
+
+```
+User
+   ↓
+Next.js Frontend
+   ↓
+FastAPI Backend
+   ↓
+LangGraph Agent
+   ↓
+Groq LLM
+   ↓
+Selected Tool
+   ↓
+PostgreSQL
+```
+
+---
+
+## Author
+
+**Vasu Sharma**
