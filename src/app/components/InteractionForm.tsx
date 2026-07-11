@@ -39,7 +39,7 @@ export default function InteractionForm() {
 
       const response = await api.post("/interactions", formData);
 
-      toast.error("Something went wrong");
+      toast.success("Interaction Saved");
 
       setFormData(initialForm);
     } catch (error) {
